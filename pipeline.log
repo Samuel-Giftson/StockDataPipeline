@@ -7767,3 +7767,7 @@
 2027-01-01 01:13:18 | INFO | Starting stock fetch job...
 2027-01-01 01:13:18 | INFO | Data fetch successful.
 2027-01-01 01:13:18 | INFO | Data appended to CSV successfully.
+2027-01-01 20:57:28 | INFO | Current ET time: 2027-01-01 15:57:28
+2027-01-01 20:57:28 | INFO | Starting stock fetch job...
+2027-01-01 20:57:29 | INFO | Data fetch successful.
+2027-01-01 20:57:29 | INFO | Data appended to CSV successfully.
